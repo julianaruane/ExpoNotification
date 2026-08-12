@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "meuapp",
+    "slug": "meuapp",
+    "version": "1.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "c01134fc-e7d9-49ac-82ae-a3f2888b6fd5"
+      }
+    }
+  }
+}
